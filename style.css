@@ -38,6 +38,9 @@ button:hover,.action-link:hover{background:#d8b56d1c;transform:translateY(-2px);
 .year{animation:glow 3s ease-in-out infinite alternate}
 @keyframes reveal{from{opacity:0;transform:translateY(22px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes glow{from{text-shadow:0 0 20px #d8b56d44}to{text-shadow:0 0 55px #f7e4b2aa}}
+.video{aspect-ratio:16/9;margin:0 0 18px;border:1px solid rgba(216,181,109,.48)}
+.video iframe{display:block;width:100%;height:100%;border:0}
+.card>:nth-child(10){animation-delay:3s}
 @media(prefers-reduced-motion:reduce){
   /* Sans mouvement : simple fondu, les textes apparaissent l'un après l'autre */
   .card,.year{animation:none}

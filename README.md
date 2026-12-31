@@ -1,14 +1,14 @@
 # Carte de vœux 2027 — M. C. Roland
 
-Carte de vœux responsive en HTML, CSS et JavaScript, avec feux d'artifice animés, musique générée par le navigateur.
+Carte de vœux responsive en HTML, CSS et JavaScript, avec feux d'artifice animés, chanson lue par le lecteur YouTube.
 
 ## Fichiers
 - `index.html` : contenu de la carte et boutons.
 - `style.css` : présentation responsive noir et or.
-- `script.js` : feux d'artifice et musique.
+- `script.js` : feux d'artifice.
 
 ## Tester
-Ouvrez `index.html` dans un navigateur récent. La musique démarre après un clic sur le bouton « Activer la musique ».
+Ouvrez `index.html` dans un navigateur récent. La chanson démarre après un appui sur lecture dans la vidéo (connexion Internet nécessaire).
 
 ## Publier sur GitHub Pages
 1. Créez un dépôt GitHub nommé `Voeux-2027`.
