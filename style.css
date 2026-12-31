@@ -38,4 +38,10 @@ button:hover,.action-link:hover{background:#d8b56d1c;transform:translateY(-2px);
 .year{animation:glow 3s ease-in-out infinite alternate}
 @keyframes reveal{from{opacity:0;transform:translateY(22px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes glow{from{text-shadow:0 0 20px #d8b56d44}to{text-shadow:0 0 55px #f7e4b2aa}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){
+  /* Sans mouvement : simple fondu, les textes apparaissent l'un après l'autre */
+  .card,.year{animation:none}
+  .card>*{animation-name:fade}
+  button,.action-link{transition:none}
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
